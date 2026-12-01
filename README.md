@@ -44,13 +44,10 @@ Alongside my analyst work, I build security-focused projects as a way to learn t
 <h2> 📜 Certifications </h2>
 
 <p>
-  <a href="ADD_YOUR_SECURITYX_CREDLY_URL"><img src="https://img.shields.io/badge/-CompTIA%20SecurityX%20(CASP%2B)-C8202F?style=flat&logo=comptia&logoColor=white" height="25"></a>
+  <a href="https://www.credly.com/badges/c4409a6b-cbc3-440c-ba25-13d478bd55e5"><img src="https://img.shields.io/badge/-CompTIA%20SecurityX%20(CASP%2B)-C8202F?style=flat&logo=comptia&logoColor=white" height="25"></a>
   <a href="https://www.credly.com/badges/169e383d-80ba-4a0a-b12b-b1cf447bac8e"><img src="https://img.shields.io/badge/-CompTIA%20CySA%2B-C8202F?style=flat&logo=comptia&logoColor=white" height="25"></a>
-  <a href="https://www.credly.com/badges/8ed7f32d-6a82-4aab-9079-8fec5bcef846/public_url"><img src="https://img.shields.io/badge/-CompTIA%20PenTest%2B-C8202F?style=flat&logo=comptia&logoColor=white" height="25"></a>
+  <a href="https://www.credly.com/badges/8ed7f32d-6a82-4aab-9079-8fec5bcef846"><img src="https://img.shields.io/badge/-CompTIA%20PenTest%2B-C8202F?style=flat&logo=comptia&logoColor=white" height="25"></a>
   <a href="https://www.credly.com/badges/9283e8db-5d15-40a4-af14-5b44b5fcc42c"><img src="https://img.shields.io/badge/-CompTIA%20Security%2B-C8202F?style=flat&logo=comptia&logoColor=white" height="25"></a>
-  <a href="https://www.credly.com/badges/c183d3cb-6f71-4313-abfd-2bae18629f53"><img src="https://img.shields.io/badge/-CompTIA%20A%2B-C8202F?style=flat&logo=comptia&logoColor=white" height="25"></a>
-  
-  <a href="https://www.credly.com/badges/bca3d97b-0a51-4905-9804-8aa872f78404/public_url"><img src="https://img.shields.io/badge/-ISC2%20CC-006400?style=flat&logoColor=white" height="25"></a>
 </p>
 
 <h2> 🤳 Connect with me! </h2>
