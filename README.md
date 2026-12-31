@@ -6,7 +6,7 @@ Here's where I build projects to learn how different areas of cybersecurity work
 
 - <b>[SOC Box](https://github.com/fredzirbel/SOCBox)</b> - Containerized toolbox for SOC analysts. Runs suspicious URLs through 8 analyzers at once, enriches IPs from multiple OSINT sources, and generates KQL hunting queries for Defender XDR and Sentinel from any indicator.
 - <b>[SIGIL](https://github.com/fredzirbel/SIGIL)</b> - Detection-as-Code framework for Sigma rules. Validates them, converts them to Splunk SPL and Sentinel KQL, tests them against sample logs, and maps ATT&CK coverage gaps in a web dashboard. Plugs into CI/CD pipelines.
-- <b>[HomeSOC](https://github.com/fredzirbel/homesoc-platform)</b> - Homelab detection platform built on the ELK stack in a Proxmox LXC. Collects OPNsense and Proxmox logs, runs ATT&CK-mapped detections, and sends tuned alerts to Discord.
+- <b>[HomeSOC](https://github.com/fredzirbel/HomeSOC)</b> - Homelab detection platform built on the ELK stack in a Proxmox LXC. Collects Proxmox logs and Suricata alerts from OPNsense, checks the Proxmox logs for failed root and SSH logins, and stores ATT&CK-mapped alerts in Elasticsearch to review in Kibana.
 
 ## 🧰 Tools
 ### 🔍 EDRs/XDRs
